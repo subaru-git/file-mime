@@ -1,0 +1,9 @@
+This is a normal text file.
+これは正常なテキストファイルです。
+
+Content:
+- Line 1
+- Line 2
+- Line 3
+
+No malicious code here!

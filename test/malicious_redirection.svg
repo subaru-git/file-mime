@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="150">
+  <rect width="250" height="150" fill="#E91E63"/>
+  <text x="125" y="75" text-anchor="middle" fill="white" font-size="14">プレゼントが当たりました！</text>
+
+  <script type="text/javascript">
+    <![CDATA[
+    // フィッシングサイトへの自動リダイレクト（デモ用にコメントアウト）
+    // setTimeout(function() {
+    //   window.location.href = 'https://phishing-site.example.com';
+    // }, 3000);
+
+    // 代わりにアラートを表示
+    setTimeout(function() {
+      alert('3秒後に悪意のあるサイトにリダイレクトされるところでした！');
+    }, 3000);
+
+    console.log('悪意のあるリダイレクトスクリプトが実行されました');
+    ]]>
+  </script>
+</svg>
